@@ -7,7 +7,7 @@
 
 <!-- Animated Typing Sub-Banner -->
 <a href="https://bhawaybhalla.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=45&lines=Building+Dual-Mode+Voice+%2B+Chat+AI+Agents+%F0%9F%8E%99%EF%B8%8F;Google+Gemini+%E2%80%A2+OpenAI+%E2%80%A2+Anthropic+Claude+APIs;Founder+%40+Bhaway+AI+%7C+PromptLagao+%7C+AIIsEverywhere" alt="Bhaway Bhalla Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=45&lines=Building+Dual-Mode+Voice+%2B+Chat+AI+Agents+%F0%9F%8E%99%EF%B8%8F;Google+Gemini+%E2%80%A2+OpenAI+%E2%80%A2+Anthropic+Claude+APIs;Hands-On+AI+Builder+%E2%80%A2+Bhaway+AI+%7C+PromptLagao+%7C+AIIsEverywhere" alt="Bhaway Bhalla Typing Banner" />
 </a>
 
 <p>
@@ -28,7 +28,8 @@
 
 ```ts
 export const bhawayBhalla = {
-  role: "AI Chatbot & Live Voice Agent Developer",
+  role: "AI Chatbot & Live Voice Agent Developer (Hands-On Builder)",
+  approach: "Shipping real production AI agents, APIs & browser tools — hands-on code, not just ideas",
   location: "New Delhi, India (Remote • EST Shift Ready)",
   education: [
     "Generative AI & Product Management — IIT Roorkee",
