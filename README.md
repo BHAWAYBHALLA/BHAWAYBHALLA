@@ -1,29 +1,54 @@
 <div align="center">
 
-<!-- Animated Hero Banner -->
+<!-- Custom Animated Wave Header Banner -->
 <a href="https://bhawaybhalla.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=95&lines=Hi%2C+I'm+Bhaway+Bhalla+%F0%9F%91%8B;AI+Chatbot+%26+Live+Voice+Agent+Developer;GenAI+%40+IIT+Roorkee+%7C+Building+Bhaway+AI" alt="Bhaway Bhalla Typing Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,45:1E1B4B,100:0891B2&height=190&section=header&text=Bhaway%20Bhalla&fontSize=44&fontColor=22D3EE&animation=fadeIn&fontAlignY=36&desc=AI%20Chatbot%20%26%20Live%20Voice%20Agent%20Developer%20%7C%20GenAI%20%40%20IIT%20Roorkee&descAlignY=58&descSize=16&descColor=E2E8F0" alt="Bhaway Bhalla Header Banner" />
+</a>
+
+<!-- Animated Typing Sub-Banner -->
+<a href="https://bhawaybhalla.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=45&lines=Building+Dual-Mode+Voice+%2B+Chat+AI+Agents+%F0%9F%8E%99%EF%B8%8F;Google+Gemini+%E2%80%A2+OpenAI+%E2%80%A2+Anthropic+Claude+APIs;Founder+%40+Bhaway+AI+%7C+PromptLagao+%7C+AIIsEverywhere" alt="Bhaway Bhalla Typing Banner" />
 </a>
 
 <p>
-  <a href="https://bhawaybhalla.com"><img src="https://img.shields.io/badge/Website-bhawaybhalla.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Website" /></a>
+  <a href="https://bhawaybhalla.com"><img src="https://img.shields.io/badge/Portfolio-bhawaybhalla.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Website" /></a>
   <a href="https://promptlagao.com"><img src="https://img.shields.io/badge/PromptLagao-AI_Prompts-1E1B4B?style=for-the-badge&logo=openai&logoColor=F472B6" alt="PromptLagao" /></a>
-  <a href="https://aiiseverywhere.com"><img src="https://img.shields.io/badge/AIIsEverywhere-200%2B_AI_Tools-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="AIIsEverywhere" /></a>
-  <a href="mailto:bhawaybhalla@gmail.com"><img src="https://img.shields.io/badge/Email-bhawaybhalla%40gmail.com-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://aiiseverywhere.com"><img src="https://img.shields.io/badge/AIIsEverywhere-200%2B_Tools-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="AIIsEverywhere" /></a>
+  <a href="https://theaihacks.com"><img src="https://img.shields.io/badge/TheAIHacks-Workflows-311042?style=for-the-badge&logo=lightning&logoColor=C084FC" alt="TheAIHacks" /></a>
+  <a href="mailto:bhawaybhalla@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=BHAWAYBHALLA&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=BHAWAYBHALLA&label=Profile%20Views&color=0891B2&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-### 🚀 About Me
+### 🧑‍💻 Developer Profile (`bhaway.config.ts`)
 
-- 🎙️ **AI Chatbot & Voice Agent Builder:** Designing low-latency, dual-mode (**Voice + Chat**) conversational AI agents with real-time Speech-to-Text (STT), Text-to-Speech (TTS), smart barge-in, and deterministic intent routing.
-- 🧠 **LLM & Prompt Engineering:** Hands-on production architecture with **Google Gemini API**, **OpenAI GPT**, and **Anthropic Claude APIs**, multi-model fallbacks, structured JSON/tool-calling, and bilingual (English/Hindi) AI workflows.
-- 🎓 **Education & Credentials:** Generative AI (GenAI) & Product Management coursework at **IIT Roorkee**; Management & Technology studies at **Mangalam School of Management and Technology**.
-- 🌐 **Ecosystem Builder:** Founder & architect behind **Bhaway AI**, **PromptLagao**, **AIIsEverywhere**, **The AI Hacks**, and **Bhaway Beats** — shipping automated web products and 120+ browser-native utilities.
+```ts
+export const bhawayBhalla = {
+  role: "AI Chatbot & Live Voice Agent Developer",
+  location: "New Delhi, India (Remote • EST Shift Ready)",
+  education: [
+    "Generative AI & Product Management — IIT Roorkee",
+    "Management & Technology — Mangalam School of Management and Technology",
+  ],
+  llmStack: ["Google Gemini API", "OpenAI GPT API", "Anthropic Claude API"],
+  voiceAndAgentSkills: [
+    "Dual-Mode Voice + Chat Agents",
+    "Speech-to-Text (STT) & Text-to-Speech (TTS)",
+    "Barge-In, Turn-Taking & Language Locking (EN/HI)",
+    "Prompt Engineering & Zero-Latency Intent Routing",
+  ],
+  liveEcosystem: [
+    "https://bhawaybhalla.com",
+    "https://promptlagao.com",
+    "https://aiiseverywhere.com",
+    "https://theaihacks.com",
+  ],
+};
+```
 
 ---
 
@@ -31,17 +56,17 @@
 
 | Project | What It Does | Tech & AI Stack | Live |
 | :--- | :--- | :--- | :---: |
-| **Bhaway AI (Voice + Chat)** | Dual-mode live Voice Stage & Text Chat assistant with instant tool/page routing, bilingual locking, & persistent audio | Gemini API, Web Speech STT/TTS, TypeScript, React | [bhawaybhalla.com](https://bhawaybhalla.com) |
-| **GEO `llms.txt` Kit** | Open-source zero-dependency GEO starter kit for AI crawler `robots.txt`, `llms.txt` & JSON-LD schema | TypeScript, Node.js, SEO/GEO | [geo-llms-kit](https://github.com/BHAWAYBHALLA/geo-llms-kit) |
-| **PromptLagao** | Structured AI prompt engineering hub, frameworks, and creator workflows | LLMs, Prompt Engineering, React | [promptlagao.com](https://promptlagao.com) |
-| **AIIsEverywhere** | Curated 200+ AI tools & browser-native utilities ecosystem | React, TanStack, Vite, Cloudflare | [aiiseverywhere.com](https://aiiseverywhere.com) |
-| **The AI Hacks** | Actionable 60-second AI workflows, micro-automations, and cheat codes | AI Automation, Web Stack | [theaihacks.com](https://theaihacks.com) |
+| **🎙️ Bhaway AI (Voice + Chat)** | Dual-mode live Voice Stage & Text Chat assistant with instant tool/page routing, bilingual locking, & persistent audio | Gemini API, Web Speech STT/TTS, TypeScript, React | [bhawaybhalla.com](https://bhawaybhalla.com) |
+| **🌐 GEO `llms.txt` Kit** | Open-source zero-dependency GEO starter kit for AI crawler `robots.txt`, `llms.txt` & JSON-LD schema | TypeScript, Node.js, SEO/GEO | [geo-llms-kit](https://github.com/BHAWAYBHALLA/geo-llms-kit) |
+| **🧠 PromptLagao** | Structured AI prompt engineering hub, frameworks, and creator workflows | LLMs, Prompt Engineering, React | [promptlagao.com](https://promptlagao.com) |
+| **🛠️ AIIsEverywhere** | Curated 200+ AI tools & browser-native utilities ecosystem | React, TanStack, Vite, Cloudflare | [aiiseverywhere.com](https://aiiseverywhere.com) |
+| **⚡ The AI Hacks** | Actionable 60-second AI workflows, micro-automations, and cheat codes | AI Automation, Web Stack | [theaihacks.com](https://theaihacks.com) |
 
 ---
 
 ### 🛠️ AI, LLM & Engineering Stack
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
@@ -51,11 +76,17 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-</p>
+</div>
 
 ---
 
-### 📊 GitHub Activity & Stats
+### 🏆 Achievements & GitHub Analytics
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=BHAWAYBHALLA&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+</div>
+
+<br />
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BHAWAYBHALLA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0E17&title_color=22D3EE&icon_color=F472B6&text_color=E2E8F0&count_private=true" alt="Bhaway Bhalla GitHub Stats" />
@@ -67,8 +98,10 @@
   <img src="https://streak-stats.demolab.com?user=BHAWAYBHALLA&theme=tokyonight&hide_border=true&background=0B0E17&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE" alt="GitHub Streak" />
 </div>
 
----
-
 <div align="center">
-  <sub>Open to Remote AI Bot Developer, Conversational AI &amp; Prompt Engineering roles (EST / Global) &bull; <a href="mailto:bhawaybhalla@gmail.com">bhawaybhalla@gmail.com</a></sub>
+  <br />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BHAWAYBHALLA&theme=tokyo-night&bg_color=0B0E17&color=22D3EE&line=F472B6&point=34D399&area=true&hide_border=true" alt="GitHub Activity Graph" />
 </div>
+
+<!-- Custom Animated Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,55:1E1B4B,100:050814&height=110&section=footer&text=Open%20to%20Remote%20AI%20Bot%20%26%20LLM%20Engineering%20Roles&fontSize=16&fontColor=E2E8F0&fontAlignY=68" alt="Footer Wave" />
