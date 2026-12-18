@@ -84,11 +84,16 @@ export const bhawayBhalla = {
 
 ---
 
-### 🏆 Achievements & GitHub Analytics
+### 🏆 Verified Milestones & Highlights
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BHAWAYBHALLA&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/IIT_Roorkee-GenAI_%26_Product_Management-0F172A?style=for-the-badge&logo=academia&logoColor=22D3EE" alt="IIT Roorkee" />
+  <img src="https://img.shields.io/badge/Production_Shipped-120%2B_Browser_Tools-1E1B4B?style=for-the-badge&logo=vercel&logoColor=F472B6" alt="120+ Tools" />
+  <img src="https://img.shields.io/badge/AI_Architecture-Dual--Mode_Voice_%2B_Chat-064E3B?style=for-the-badge&logo=openai&logoColor=34D399" alt="Voice + Chat AI" />
+  <img src="https://img.shields.io/badge/Ecosystems-8%2B_Live_Brands-311042?style=for-the-badge&logo=cloudflare&logoColor=C084FC" alt="8+ Live Brands" />
 </div>
+
+### 📊 GitHub Analytics & Activity
 
 <br />
 
