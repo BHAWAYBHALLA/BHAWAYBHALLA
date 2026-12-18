@@ -65,7 +65,7 @@ export const bhawayBhalla = {
 | **🏠 TrustGhar** | AI-powered real estate compass, property buy-score analyzer, CIBIL & rent-agreement utilities | AI Scoring, TypeScript, React, SSR | [bhawaybhalla.com/trustghar](https://bhawaybhalla.com/trustghar) |
 | **🎵 Bhaway Beats** | AI-powered music & Sukoon audio streaming platform integrated with live voice control | Web Audio, YouTube IFrame API, React | [bhawaybhalla.com/beats](https://bhawaybhalla.com/beats) |
 | **🧰 120+ Browser Tools & 210+ Games** | Client-side PDF, Media (MP3↔MP4), ATS Resume Scanner & HTML5 Canvas arcade | WebAssembly, FFmpeg, PDF.js, Canvas | [bhawaybhalla.com/tools](https://bhawaybhalla.com/tools) |
-| **🛒 ShopToScreen & NamasteGerman** | Offline-to-Online (O2O) local shop digitization & interactive German language learning platforms | Full-Stack TypeScript, React | [GitHub Profile](https://github.com/BHAWAYBHALLA) |
+| **🛒 ShopToScreen** | Offline-to-Online (O2O) platform helping local offline shops go digital & reach customers' screens | Full-Stack TypeScript, React | [shoptoscreen.com](https://shoptoscreen.com) |
 
 ---
 
