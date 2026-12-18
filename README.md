@@ -99,7 +99,7 @@ export const bhawayBhalla = {
 <br />
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BHAWAYBHALLA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0E17&title_color=22D3EE&icon_color=F472B6&text_color=E2E8F0&count_private=true" alt="Bhaway Bhalla GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BHAWAYBHALLA&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0B0E17&title_color=22D3EE&icon_color=F472B6&text_color=E2E8F0&count_private=true" alt="Bhaway Bhalla GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BHAWAYBHALLA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0E17&title_color=22D3EE&text_color=E2E8F0" alt="Top Languages" />
 </div>
 
