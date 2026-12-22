@@ -14,7 +14,8 @@
   <a href="https://bhawaybhalla.com"><img src="https://img.shields.io/badge/Portfolio-bhawaybhalla.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Website" /></a>
   <a href="https://promptlagao.com"><img src="https://img.shields.io/badge/PromptLagao-AI_Prompts-1E1B4B?style=for-the-badge&logo=openai&logoColor=F472B6" alt="PromptLagao" /></a>
   <a href="https://aiiseverywhere.com"><img src="https://img.shields.io/badge/AIIsEverywhere-200%2B_Tools-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="AIIsEverywhere" /></a>
-  <a href="https://bhawaybhalla.com/trustghar"><img src="https://img.shields.io/badge/TrustGhar-PropTech_AI-1E293B?style=for-the-badge&logo=homeassistant&logoColor=FBBF24" alt="TrustGhar" /></a>
+  <a href="https://trustghar.com"><img src="https://img.shields.io/badge/TrustGhar-PropTech_AI-1E293B?style=for-the-badge&logo=homeassistant&logoColor=FBBF24" alt="TrustGhar" /></a>
+  <a href="https://shoptoscreen.com"><img src="https://img.shields.io/badge/ShopToScreen-O2O_Digital-065F46?style=for-the-badge&logo=shopify&logoColor=34D399" alt="ShopToScreen" /></a>
   <a href="mailto:bhawaybhalla@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -46,7 +47,8 @@ export const bhawayBhalla = {
     "https://bhawaybhalla.com",
     "https://promptlagao.com",
     "https://aiiseverywhere.com",
-    "https://bhawaybhalla.com/trustghar",
+    "https://trustghar.com",
+    "https://shoptoscreen.com",
     "https://bhawaybhalla.com/beats",
   ],
 };
@@ -62,7 +64,7 @@ export const bhawayBhalla = {
 | **🌐 GEO `llms.txt` Kit** | Open-source zero-dependency GEO starter kit for AI crawler `robots.txt`, `llms.txt` & JSON-LD schema | TypeScript, Node.js, SEO/GEO | [geo-llms-kit](https://github.com/BHAWAYBHALLA/geo-llms-kit) |
 | **🧠 PromptLagao** | Structured AI prompt engineering hub, frameworks, and creator workflows | LLMs, Prompt Engineering, React | [promptlagao.com](https://promptlagao.com) |
 | **🛠️ AIIsEverywhere** | Curated 200+ AI tools & discovery ecosystem | React, TanStack, Vite, Cloudflare | [aiiseverywhere.com](https://aiiseverywhere.com) |
-| **🏠 TrustGhar** | AI-powered real estate compass, property buy-score analyzer, CIBIL & rent-agreement utilities | AI Scoring, TypeScript, React, SSR | [bhawaybhalla.com/trustghar](https://bhawaybhalla.com/trustghar) |
+| **🏠 TrustGhar** | AI-powered real estate compass, property buy-score analyzer, CIBIL & rent-agreement utilities | AI Scoring, TypeScript, React, SSR | [trustghar.com](https://trustghar.com) |
 | **🎵 Bhaway Beats** | AI-powered music & Sukoon audio streaming platform integrated with live voice control | Web Audio, YouTube IFrame API, React | [bhawaybhalla.com/beats](https://bhawaybhalla.com/beats) |
 | **🧰 120+ Browser Tools & 210+ Games** | Client-side PDF, Media (MP3↔MP4), ATS Resume Scanner & HTML5 Canvas arcade | WebAssembly, FFmpeg, PDF.js, Canvas | [bhawaybhalla.com/tools](https://bhawaybhalla.com/tools) |
 | **🛒 ShopToScreen** | Offline-to-Online (O2O) platform helping local offline shops go digital & reach customers' screens | Full-Stack TypeScript, React | [shoptoscreen.com](https://shoptoscreen.com) |
