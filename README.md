@@ -2,7 +2,7 @@
 
 <!-- Custom Animated Wave Header Banner -->
 <a href="https://bhawaybhalla.com">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,45:1E1B4B,100:0891B2&height=190&section=header&text=Bhaway%20Bhalla&fontSize=44&fontColor=22D3EE&animation=fadeIn&fontAlignY=36&desc=AI%20Chatbot%20%26%20Live%20Voice%20Agent%20Developer%20%7C%20GenAI%20%40%20IIT%20Roorkee&descAlignY=58&descSize=16&descColor=E2E8F0" alt="Bhaway Bhalla Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,45:1E1B4B,100:0891B2&height=190&section=header&text=Bhaway%20Bhalla&fontSize=44&fontColor=22D3EE&animation=fadeIn&fontAlignY=36&desc=Applied%20AI%20%26%20Product%20Operations%20%7C%20iHUB%20DivyaSampark%20%40%20IIT%20Roorkee&descAlignY=58&descSize=16&descColor=E2E8F0" alt="Bhaway Bhalla Header Banner" />
 </a>
 
 <!-- Animated Typing Sub-Banner -->
@@ -13,9 +13,12 @@
 <p>
   <a href="https://bhawaybhalla.com"><img src="https://img.shields.io/badge/Portfolio-bhawaybhalla.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Website" /></a>
   <a href="https://promptlagao.com"><img src="https://img.shields.io/badge/PromptLagao-AI_Prompts-1E1B4B?style=for-the-badge&logo=openai&logoColor=F472B6" alt="PromptLagao" /></a>
-  <a href="https://aiiseverywhere.com"><img src="https://img.shields.io/badge/AIIsEverywhere-200%2B_Tools-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="AIIsEverywhere" /></a>
+  <a href="https://aiiseverywhere.com"><img src="https://img.shields.io/badge/AIIsEverywhere-300%2B_Tools-064E3B?style=for-the-badge&logo=sparkles&logoColor=34D399" alt="AIIsEverywhere" /></a>
   <a href="https://trustghar.com"><img src="https://img.shields.io/badge/TrustGhar-PropTech_AI-1E293B?style=for-the-badge&logo=homeassistant&logoColor=FBBF24" alt="TrustGhar" /></a>
   <a href="https://shoptoscreen.com"><img src="https://img.shields.io/badge/ShopToScreen-O2O_Digital-065F46?style=for-the-badge&logo=shopify&logoColor=34D399" alt="ShopToScreen" /></a>
+  <a href="https://www.linkedin.com/in/bhawaybhalla/"><img src="https://img.shields.io/badge/LinkedIn-Bhaway_Bhalla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/bhawaybhalla"><img src="https://img.shields.io/badge/X-@bhawaybhalla-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.youtube.com/@bhawaybhalla"><img src="https://img.shields.io/badge/YouTube-Bhaway_Bhalla-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="mailto:bhawaybhalla@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -29,11 +32,11 @@
 
 ```ts
 export const bhawayBhalla = {
-  role: "AI Chatbot & Live Voice Agent Developer (Hands-On Builder)",
-  approach: "Shipping real production AI agents, APIs & browser tools — hands-on code, not just ideas",
-  location: "New Delhi, India (Remote • EST Shift Ready)",
+  role: "Applied AI & Product Operations | AI Chatbot & Live Voice Agent Builder",
+  approach: "Shipping real production AI agents, APIs & browser tools — hands-on execution, immediate joiner",
+  location: "New Delhi, India (Remote • Hybrid • EST/IST Ready)",
   education: [
-    "Generative AI & Product Management — IIT Roorkee",
+    "Applied AI & Product Management — iHUB DivyaSampark @ IIT Roorkee",
     "Management & Technology — Mangalam School of Management and Technology",
   ],
   llmStack: ["Google Gemini API", "OpenAI GPT API", "Anthropic Claude API"],
@@ -63,7 +66,7 @@ export const bhawayBhalla = {
 | **🎙️ Bhaway AI (Voice + Chat)** | Dual-mode live Voice Stage & Text Chat assistant with instant tool/page routing, bilingual locking, & persistent audio | Gemini API, Web Speech STT/TTS, TypeScript, React | [bhawaybhalla.com](https://bhawaybhalla.com) |
 | **🌐 GEO `llms.txt` Kit** | Open-source zero-dependency GEO starter kit for AI crawler `robots.txt`, `llms.txt` & JSON-LD schema | TypeScript, Node.js, SEO/GEO | [geo-llms-kit](https://github.com/BHAWAYBHALLA/geo-llms-kit) |
 | **🧠 PromptLagao** | Structured AI prompt engineering hub, frameworks, and creator workflows | LLMs, Prompt Engineering, React | [promptlagao.com](https://promptlagao.com) |
-| **🛠️ AIIsEverywhere** | Curated 200+ AI tools & discovery ecosystem | React, TanStack, Vite, Cloudflare | [aiiseverywhere.com](https://aiiseverywhere.com) |
+| **🛠️ AIIsEverywhere** | Curated 300+ AI tools, converters & discovery ecosystem | React, TanStack, Vite, Cloudflare | [aiiseverywhere.com](https://aiiseverywhere.com) |
 | **🏠 TrustGhar** | AI-powered real estate compass, property buy-score analyzer, CIBIL & rent-agreement utilities | AI Scoring, TypeScript, React, SSR | [trustghar.com](https://trustghar.com) |
 | **🎵 Bhaway Beats** | AI-powered music & Sukoon audio streaming platform integrated with live voice control | Web Audio, YouTube IFrame API, React | [bhawaybhalla.com/beats](https://bhawaybhalla.com/beats) |
 | **🧰 120+ Browser Tools & 210+ Games** | Client-side PDF, Media (MP3↔MP4), ATS Resume Scanner & HTML5 Canvas arcade | WebAssembly, FFmpeg, PDF.js, Canvas | [bhawaybhalla.com/tools](https://bhawaybhalla.com/tools) |
